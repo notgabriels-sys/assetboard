@@ -1,0 +1,31 @@
+[release]
+title = "Example transmission"
+artist = "Example Artist"
+requirements_basis = "Artist-declared release-asset handoff requirements."
+
+[[assets]]
+id = "front-cover"
+position = 1
+relative_path = "artwork/front-cover.png"
+role = "Front cover"
+allowed_extensions = [".png", ".jpg"]
+state = "locked"
+notes = ""
+
+[[assets]]
+id = "release-square"
+position = 2
+relative_path = "social/release-square.jpg"
+role = "Square social asset"
+allowed_extensions = [".jpg", ".jpeg", ".png"]
+state = "review"
+notes = "Confirm the final crop after a visual review."
+
+[[assets]]
+id = "press-portrait"
+position = 3
+relative_path = "press/portrait.png"
+role = "Portrait press image"
+allowed_extensions = [".png", ".jpg"]
+state = "draft"
+notes = ""
