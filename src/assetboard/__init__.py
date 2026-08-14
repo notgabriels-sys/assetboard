@@ -1,0 +1,1 @@
+"""Assetboard package."""
